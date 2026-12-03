@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Examples</title>
+</head>
+<body>
+    <h1>HTML Media Examples</h1>
+    <hr>
+
+    <!-- Image Example -->
+    <figure>
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800" width="300" alt="Sales Chart">
+        <figcaption>
+            Figure 1: Annual Sales Chart
+        </figcaption>
+    </figure>
+    <hr>
+
+    <!-- C Program Example -->
+    <figure>
+        <pre>
+int a = 10;
+int b = 20;
+int sum = a + b;
+printf("%d", sum);
+        </pre>
+        <figcaption>
+            Figure 2: C Program to Add Two Numbers
+        </figcaption>
+    </figure>
+    <hr>
+
+    <!-- Audio Example -->
+    <h2>Fed Up - Slowed</h2>
+    <audio controls loop preload="metadata">
+        <source src="fedup.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+    <hr>
+
+    <!-- YouTube Video Example -->
+    <h2>Project - K</h2>
+    <iframe
+        src="https://www.youtube.com/embed/Nzf4KPv8R9M" width="500" height="300" title="Project K Video" allowfullscreen>
+    </iframe>
+    <hr>
+
+    <!-- KL University Portal -->
+    <h2>K.L. University Portal</h2>
+    <iframe src="https://kluniversity.in" width="500" height="300" title="KL University Portal">
+    </iframe>
+    <hr>
+
+    <!-- PDF Example -->
+    <h2>PDF Example</h2>
+    <embed src="Mathematics for AI - Certificate.pdf" type="application/pdf" width="500" height="400">
+    <hr>
+
+    <!-- Picture Example -->
+    <h2>Picture Example - Sheru Bhai</h2>
+    <picture>
+        <source media="(max-width: 1080px)" srcset="https://sherubhai.ai/assets/img/scenes/sheru-bhai-aviators-800.webp">
+        <source media="(min-width: 1081px)" srcset="https://sherubhai.ai/assets/img/scenes/sheru-bhai-aviators-800.webp">
+        <img src="https://sherubhai.ai/assets/img/scenes/sheru-bhai-aviators-800.webp" alt="Sheru Bhai - White Lion" width="500">
+    </picture>
+
+    <h2>Canvas Example</h2>
+    <canvas id="myCanvas" width="300" height="150" style="border: 1px solid black;"></canvas>
+    <script>
+        var c = document.getElementById("myCanvas");
+        var ctx = c.getContext("2d");
+        ctx.fillStyle = "blue";
+        ctx.fillRect(50, 30, 150, 80);
+    </script>
+
+    <h2>SVG Example</h2>
+    <svg width="300" height="150">
+        <circle
+    </svg>
+
+</body>
+</html>
