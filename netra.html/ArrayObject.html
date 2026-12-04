@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Array objects in JavaScript
+        </title>
+
+    </head>
+    <body>
+        <Script>
+            
+            let Friends =[
+                {Name:"Khasim",Age:18,Marks:90},
+                {Name:"Bhargava",Age:19,Marks:95},
+                {Name:"Bhavan",Age:18,Marks:85},
+                {Name:"Puneeth",Age:19,Marks:99},
+            ];
+            
+            document.write(Friends[0].Name);document.write("<br>");
+            document.write(Friends[1].Name);document.write("<br>");
+            document.write(Friends[2].Name);document.write("<br>");
+            document.write(Friends[3].Name);document.write("<br>");
+            
+            console.log(Friends[0].Name);
+            console.log(Friends[1].Name);
+            console.log(Friends[2].Name);
+            console.log(Friends[3].Name);
+            
+            let message =()=> "Hello Everyone";
+            document.write(message());
+            document.write("<br>");
+            
+            let addition = (a,b) => a+b;
+            document.write("Addition of 2 numbers is: "+ addition(5,10));
+            document.write("<br>");
+            let marks=[69, 88, 81, 99];
+            let result =marks.filter(marks => marks>70);
+            document.write("Marks greater than 70 are: "+result);
+
+            let total = marks.reduce((sum, marks)=>{return sum+marks;},0);
+            document.write("Total marks are: "+total);
+            Document.write("<br>");
+
+        </Script>
+    </body>
+</html>
