@@ -1,46 +1,80 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <title>
-            Array objects in JavaScript
-        </title>
+<head>
+    <title>Array Objects in JavaScript</title>
+</head>
+<body>
+<script>
 
-    </head>
-    <body>
-        <Script>
-            
-            let Friends =[
-                {Name:"Khasim",Age:18,Marks:90},
-                {Name:"Bhargava",Age:19,Marks:95},
-                {Name:"Bhavan",Age:18,Marks:85},
-                {Name:"Puneeth",Age:19,Marks:99},
-            ];
-            
-            document.write(Friends[0].Name);document.write("<br>");
-            document.write(Friends[1].Name);document.write("<br>");
-            document.write(Friends[2].Name);document.write("<br>");
-            document.write(Friends[3].Name);document.write("<br>");
-            
-            console.log(Friends[0].Name);
-            console.log(Friends[1].Name);
-            console.log(Friends[2].Name);
-            console.log(Friends[3].Name);
-            
-            let message =()=> "Hello Everyone";
-            document.write(message());
-            document.write("<br>");
-            
-            let addition = (a,b) => a+b;
-            document.write("Addition of 2 numbers is: "+ addition(5,10));
-            document.write("<br>");
-            let marks=[69, 88, 81, 99];
-            let result =marks.filter(marks => marks>70);
-            document.write("Marks greater than 70 are: "+result);
+    let Employees = [
+        { id: 101, Name: "Khasim", Age: 18, salary: 100000, department: "CSE" },
+        { id: 102, Name: "Bhargava", Age: 18, salary: 100000, department: "ECE" },
+        { id: 103, Name: "Bhavan", Age: 19, salary: 10000, department: "ECE" },
+        { id: 104, Name: "Puneeth", Age: 17, salary: 1000000, department: "CSE" }
+    ];
 
-            let total = marks.reduce((sum, marks)=>{return sum+marks;},0);
-            document.write("Total marks are: "+total);
-            Document.write("<br>");
+    console.log(Employees);
 
-        </Script>
-    </body>
+    for (let emp of Employees) {
+        document.write(
+            emp.id + " " + emp.Name + " " +
+            emp.Age + " " + emp.salary + " " +
+            emp.department
+        );
+        document.write("<br>");
+    }
+
+    document.write("<br>");
+    document.write(Employees[0].Name + "<br>");
+    document.write(Employees[1].Name + "<br>");
+    document.write(Employees[2].Name + "<br>");
+    document.write(Employees[3].Name + "<br>");
+
+    console.log(Employees[0].Name);
+    console.log(Employees[1].Name);
+    console.log(Employees[2].Name);
+    console.log(Employees[3].Name);
+
+    let message = () => "Hello Everyone";
+    document.write("<br>" + message());
+
+    let salary = [100000, 100000, 100000, 1000000];
+
+    let result = salary.filter(salary => salary > 30000);
+
+    document.write("<br>Salary greater than 30000: " + result);
+
+    let total = salary.reduce((sum, salary) => {return sum + salary;}, 0);
+
+    document.write("<br>Total salary is: " + total);
+
+    let averageSalary = total / Employees.length;
+
+    document.write("<br>Average Salary: " + averageSalary);
+
+    let Employeeswithsalaryincreased = Employees.map((emp) => {
+        return {
+            ...emp,
+            salary: emp.salary + emp.salary * 0.1
+        };
+    });
+
+    document.write("<br><br>Employees with salary increased:<br>");
+
+    document.write(
+        Employeeswithsalaryincreased.map((emp) =>
+            emp.Name + " - " + emp.salary
+        ).join("<br>")
+    );
+
+    let cseemp = Employees.filter((emp) => emp.department === "CSE");
+    document.write("<br><br>Employees in CSE department: ");
+    document.write(cseemp.map((emp) => emp.Name).join(", "));
+
+    let eceemp = Employees.filter((emp) => emp.department === "ECE");
+    document.write("<br><br>Employees in ECE department: ");
+    document.write(eceemp.map((emp) => emp.Name).join(", "));
+
+</script>
+</body>
 </html>
