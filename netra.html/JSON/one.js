@@ -1,13 +1,13 @@
-let student = {
-    name: "Ravi",
-    age : 20,
-    marks : 85,
-};
-let jsonData = JSON.stringify(student);
-console.log(typeof student);
-console.log(jsonData);
-console.log(typeof jsonData);
-
-let parsedData = JSON.parse(jsonData);
-console.log(parsedData);
-console.log(typeof parsedData);
+function getData(){
+    return new Promise((resolve) => {
+        setTimeout(() => {
+            resolve("Studnet Details Received");
+        }, 2000);
+    });
+}
+async function display() {
+    console.log("Fetching Data...");
+    let result = await getData();
+    console.log(result);
+    console.log("Program Completed");
+}

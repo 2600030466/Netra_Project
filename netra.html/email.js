@@ -1,10 +1,9 @@
 function validateForm() {
-  // Get input values
+
   let username = document.getElementById("username").value;
   let password = document.getElementById("password").value;
   let email = document.getElementById("email").value;
 
-  // Reset previous messages
   document.getElementById("userError").innerHTML = "";
   document.getElementById("passError").innerHTML = "";
   document.getElementById("emailError").innerHTML = "";
@@ -12,7 +11,6 @@ function validateForm() {
 
   let valid = true;
 
-  // Username validation
   let userPattern = /^[A-Za-z][A-Za-z0-9_.]{7,}$/;
 
   if (!userPattern.test(username)) {
@@ -22,7 +20,6 @@ function validateForm() {
     valid = false;
   }
 
-  // Password validation
   let passPattern =
     /^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[@#$%&*])[A-Za-z0-9@#$%&*]{8,}$/;
 
@@ -33,7 +30,6 @@ function validateForm() {
     valid = false;
   }
 
-  // Email validation
   let emailPattern =
     /^[A-Za-z0-9][A-Za-z0-9._+-]*@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/;
   if (!emailPattern.test(email)) {
@@ -41,7 +37,7 @@ function validateForm() {
       "Please enter a valid email address.";
     valid = false;
   }
-  // Final result
+
   if (valid) {
     document.getElementById("result").innerHTML = "Registration Successful!";
     document.getElementById("result").className = "success";
