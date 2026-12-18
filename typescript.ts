@@ -77,7 +77,7 @@ console.log(emp2);*/
 
 //Enums(they allow us to define a collection of named constants)
 
-enum Days{
+/*enum Days{
     Monday,
     Tuesday,
     Wednesday,
@@ -88,4 +88,6 @@ enum Days{
 }
 let today:Days=Days.Monday;
 
-console.log(today);
+console.log(today);*/
+
+//Arrays
