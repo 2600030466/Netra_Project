@@ -1,4 +1,4 @@
-import { useState } from 'react'
+/*import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
@@ -119,4 +119,32 @@ function App() {
   )
 }
 
+export default App*/
+
+/*import "./App.css";
+function App() {
+  function showMessage(){
+    alert("Welcome To React JS");
+  }
+  return(
+    <div>
+    <h1>Hello World!</h1>
+    <button onClick={showMessage}>
+    click Me 
+    </button>
+    </div>
+  );
+}
+export default App;*/
+
+function App(){
+  const currentDate = new Date();
+  return(
+    <div>
+      <h2>Current Date and Time</h2>
+      <p>{currentDate.toLocaleDateString()}</p>
+      <p>{currentDate.toLocaleTimeString()}</p>
+    </div>
+  );
+}
 export default App
