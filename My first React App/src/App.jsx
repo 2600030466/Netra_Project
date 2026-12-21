@@ -137,13 +137,39 @@ function App() {
 }
 export default App;*/
 
-function App(){
+/*function App(){
   const currentDate = new Date();
   return(
     <div>
       <h2>Current Date and Time</h2>
       <p>{currentDate.toLocaleDateString()}</p>
       <p>{currentDate.toLocaleTimeString()}</p>
+    </div>
+  );
+}
+export default App;*/
+
+import StudentCard from "./Components/StudentCard";
+function App() {
+  return (
+    <div>
+      <h1>Student Information</h1>
+
+      <StudentCard
+        name="Puneeth"
+        rollno="466"
+        branch="CSE"
+      />
+      <StudentCard
+        name="Khasim"
+        rollno="735"
+        branch="CSE"
+      />
+      <StudentCard
+        name="Bhargava"
+        rollno="360"
+        branch="ECE"
+      />
     </div>
   );
 }
