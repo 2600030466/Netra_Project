@@ -149,7 +149,7 @@ export default App;*/
 }
 export default App;*/
 
-import StudentCard from "./Components/StudentCard";
+/*import StudentCard from "./Components/StudentCard";
 function App() {
   return (
     <div>
@@ -173,4 +173,24 @@ function App() {
     </div>
   );
 }
-export default App;
+export default App;*/
+
+import './App.css'
+
+function App(){
+  return(
+    <>
+    <nav className="nav">
+      <Link to="/">Home</Link>
+      <Link to="/about">About</Link>
+      <Link to="/contact">Contact</Link>
+    </nav>
+
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/about" element={<About />} />
+      <Route path="/contact" element={<Contact />} />
+    </Routes>
+    </>
+  )
+}
