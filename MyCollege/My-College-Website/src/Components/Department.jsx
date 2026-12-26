@@ -49,8 +49,8 @@ function Department() {
       <h3>Mechanical</h3>
       <p>Machines and manufacturing.</p>
 
-      <h3>Civil</h3>
-      <p>Construction and building design.</p>
+      <h3>Gaming</h3>
+      <p>Game of Thrones(GOT).</p>
 
       <h3>Electrical</h3>
       <p>Power systems and electrical machines.</p>
